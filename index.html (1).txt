@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morocco Sllek Tours</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #d2691e; color: white; text-align: center; padding: 20px; } /* Earthy orange for Morocco theme */
+        .logo { font-size: 24px; font-weight: bold; margin-bottom: 10px; }
+        nav { background-color: #8b4513; padding: 10px; text-align: center; } /* Brown for desert */
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .hero { background-image: url('https://source.unsplash.com/featured/?morocco,sahara'); background-size: cover; height: 400px; text-align: center; color: white; padding-top: 150px; }
+        .activities { padding: 20px; text-align: center; }
+        .activity { border: 1px solid #ddd; margin: 10px; padding: 15px; display: inline-block; width: 300px; background-color: white; border-radius: 8px; }
+        .activity img { width: 100%; height: 150px; object-fit: cover; border-radius: 5px; }
+        footer { background-color: #d2691e; color: white; text-align: center; padding: 10px; }
+        button { background-color: #8b4513; color: white; border: none; padding: 10px; cursor: pointer; border-radius: 5px; }
+        button:hover { background-color: #a0522d; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            🌵 MOROCCO SLLEK TOURS 🌵<br>
+            🏜️ Amazigh Adventures in the Sahara 🏜️
+        </div>
+        <p>Discover the magic of Morocco with our exclusive activities!</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home" class="hero">
+        <h2>Explore Morocco Like Never Before</h2>
+        <p>From Sahara dunes to ancient medinas – book your adventure today!</p>
+    </section>
+    <section id="activities" class="activities">
+        <h2>Our Activities</h2>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?sahara,desert" alt="Sahara Desert">
+            <h3>Sahara Desert Camel Trek</h3>
+            <p>Ride camels through dunes, overnight in a Berber camp. Duration: 2 days. Inclusions: Meals, guide.</p>
+            <p><strong>Price: $120/person</strong></p>
+            <button onclick="bookActivity('Sahara Desert Camel Trek')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?fez,medina" alt="Fez Medina">
+            <h3>Fez Medina Walking Tour</h3>
+            <p>Explore ancient souks, tanneries, and palaces. Duration: Half-day. Inclusions: Local guide, tea.</p>
+            <p><strong>Price: $50/person</strong></p>
+            <button onclick="bookActivity('Fez Medina Walking Tour')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?chefchaouen,blue" alt="Chefchaouen">
+            <h3>Chefchaouen Blue City Hike</h3>
+            <p>Wander the blue-washed alleys and nearby waterfalls. Duration: Full day. Inclusions: Transport, lunch.</p>
+            <p><strong>Price: $70/person</strong></p>
+            <button onclick="bookActivity('Chefchaouen Blue City Hike')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?dades,gorge" alt="Dades Gorge">
+            <h3>Dades Valley Gorge Adventure</h3>
+            <p>Jeep tour through gorges, visit rock formations. Duration: 1 day. Inclusions: 4x4 vehicle, guide.</p>
+            <p><strong>Price: $80/person</strong></p>
+            <button onclick="bookActivity('Dades Valley Gorge Adventure')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?ouarzazate,atlas" alt="Ouarzazate">
+            <h3>Ouarzazate Atlas Film Studios Tour</h3>
+            <p>Visit movie sets (e.g., Game of Thrones locations). Duration: Half-day. Inclusions: Entry, guide.</p>
+            <p><strong>Price: $60/person</strong></p>
+            <button onclick="bookActivity('Ouarzazate Atlas Film Studios Tour')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?tinghir,oasis" alt="Tinghir Oasis">
+            <h3>Tinghir Palm Grove Oasis Trek</h3>
+            <p>Hike through date palms and canyons. Duration: Full day. Inclusions: Meals, transport.</p>
+            <p><strong>Price: $90/person</strong></p>
+            <button onclick="bookActivity('Tinghir Palm Grove Oasis Trek')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?todra,gorge" alt="Todra Gorge">
+            <h3>Todra Gorge Climbing</h3>
+            <p>Rock climbing or canyoning in dramatic gorges. Duration: 1 day. Inclusions: Equipment, instructor.</p>
+            <p><strong>Price: $100/person</strong></p>
+            <button onclick="bookActivity('Todra Gorge Climbing')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?atlas,mountains" alt="Atlas Mountains">
+            <h3>Marrakech to Atlas Mountains Day Trip</h3>
+            <p>Visit Berber villages, Ourika Valley. Duration: Full day. Inclusions: Bus, lunch.</p>
+            <p><strong>Price: $75/person</strong></p>
+            <button onclick="bookActivity('Marrakech to Atlas Mountains Day Trip')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?rabat,casablanca" alt="Rabat Casablanca">
+            <h3>Rabat and Casablanca Coastal Tour</h3>
+            <p>Explore capitals, beaches, and history. Duration: 2 days. Inclusions: Hotel, guide.</p>
+            <p><strong>Price: $150/person</strong></p>
+            <button onclick="bookActivity('Rabat and Casablanca Coastal Tour')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?morocco,roadtrip" alt="Morocco Road Trip">
+            <h3>Full Morocco Road Trip</h3>
+            <p>7-day itinerary from north to south (Chefchaouen to Sahara). Duration: 7 days. Inclusions: Vehicle, camps.</p>
+            <p><strong>Price: $500/person</strong></p>
+            <button onclick="bookActivity('Full Morocco Road Trip')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?amazigh,culture" alt="Amazigh Culture">
+            <h3>Amazigh Cultural Experience</h3>
+            <p>Cooking class with Berber families in the mountains. Duration: Half-day. Inclusions: Ingredients, demo.</p>
+            <p><strong>Price: $40/person</strong></p>
+            <button onclick="bookActivity('Amazigh Cultural Experience')">Book Now</button>
+        </div>
+        <div class="activity">
+            <img src="https://source.unsplash.com/featured/?sahara,stars" alt="Sahara Stars">
+            <h3>Sahara Desert Star Gazing</h3>
+            <p>Night tour with telescopes and storytelling. Duration: Evening. Inclusions: Transport, blankets.</p>
+            <p><strong>Price: $30/person</strong></p>
+            <button onclick="bookActivity('Sahara Desert Star Gazing')">Book Now</button>
+        </div>
+    </section>
+    <footer id="contact">
+        <p>Contact Us: +212 676-563143 | Instagram: <a href="https://instagram.com/sinyan_qiouh" target="_blank">@sinyan_qiouh</a></p>
+    </footer>
+    <script>
+        function bookActivity(activity) {
+            alert(`Booking for ${activity} initiated! Contact us at +212 676-563143 or DM @sinyan_qiouh for details.`);
+            // In a real site, integrate with a booking system like Calendly or Stripe for payments.
+        }
+    </script>
+</body>
+</html>
